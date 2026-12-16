@@ -15,26 +15,6 @@ JanSetu helps people in India get help from the government **in whatever languag
 
 ---
 
-## Screenshots
-
-**A Tamil question finds pension schemes described in Tamil and Telugu.** Each result shows the passage that matched, the language it is in, and the key benefits.
-
-![Cross-lingual scheme search](docs/screenshots/02-search-results.jpg)
-
-**A Hindi complaint is routed to Water Supply and linked to the same complaint filed earlier in Marathi** (similarity 96). The live feed on the right updates over WebSocket.
-
-![Complaint routing and repeat detection](docs/screenshots/04-complaint.jpg)
-
-| Home: ask in any language | Scheme details: benefits, documents, official link |
-|---|---|
-| ![Home](docs/screenshots/01-home.jpg) | ![Scheme detail](docs/screenshots/03-scheme-detail.jpg) |
-| **Officer dashboard (live)** | **Themes: same issue, any language, one group** |
-| ![Officer dashboard](docs/screenshots/05-dashboard.jpg) | ![Themes](docs/screenshots/06-themes.jpg) |
-| **Evaluation: Param 2 vs keyword search** | **Works on phones** |
-| ![Evaluation](docs/screenshots/07-evaluation.jpg) | <img src="docs/screenshots/08-mobile.jpg" alt="Mobile view" width="260"> |
-
----
-
 ## Why it matters for India
 
 * 22 scheduled languages, but most scheme information is written in English or Hindi. A farmer in Odisha or a widow in Tamil Nadu should not need to know the scheme's name, or the language it is written in, to find it.
@@ -158,6 +138,6 @@ See **[EVALUATION.md](EVALUATION.md)** and the in-app *Evaluation* page. Summary
 ```
 backend/   FastAPI app (app/), datasets (data/), vector snapshot (snapshots/)
 frontend/  React app (src/), nginx.conf, Dockerfile
-docs/      presentation, screenshots
+docs/      presentation
 docker-compose.yml   .env.example   EVALUATION.md
 ```
