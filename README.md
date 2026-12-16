@@ -158,5 +158,6 @@ See **[EVALUATION.md](EVALUATION.md)** and the in-app *Evaluation* page. Summary
 ```
 backend/   FastAPI app (app/), datasets (data/), vector snapshot (snapshots/)
 frontend/  React app (src/), nginx.conf, Dockerfile
-docker-compose.yml   .env.example   DEPLOY_AWS.md   EVALUATION.md   SUBMISSION.md
+docs/      presentation, screenshots
+docker-compose.yml   .env.example   EVALUATION.md
 ```
