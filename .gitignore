@@ -1,0 +1,17 @@
+# secrets
+.env
+*.pem
+
+# build / deps
+node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.venv/
+
+# local
+.DS_Store
+.vscode/
+.idea/
+
+*.tsbuildinfo
