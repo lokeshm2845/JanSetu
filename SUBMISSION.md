@@ -1,4 +1,4 @@
-# Submission checklist — BharatGen Embeddathon 2026
+﻿# Submission checklist — BharatGen Embeddathon 2026
 
 Submission closes **6 pm IST, 17 December**. The team leader (Lokesh Magare) submits **once**.
 
@@ -12,7 +12,7 @@ Submission closes **6 pm IST, 17 December**. The team leader (Lokesh Magare) sub
 | GitHub link | https://github.com/lokeshm2845/JanSetu | ✅ (make sure it is **Public**) |
 | README | `README.md` in the repo (lists every model call) | ✅ |
 | Evaluation | https://github.com/lokeshm2845/JanSetu/blob/main/EVALUATION.md | ✅ |
-| Demo link (optional) | http://13.127.17.115 (use the Elastic IP instead if you attached one) | ✅ |
+| Demo link (optional) | http://43.204.155.10 (Elastic IP, fixed) | ✅ |
 | API key used | Paste it **only into the form field**. Never commit it to GitHub | ⬜ |
 
 ## Steps once the API key arrives

@@ -1,8 +1,8 @@
-# JanSetu · जनसेतु — Every citizen. Every language. One bridge.
+﻿# JanSetu · जनसेतु — Every citizen. Every language. One bridge.
 
 **BharatGen Embeddathon 2026 · Team Vertex Victors (Team ID `TM-5481CAF4BB6`)**
 
-**Live demo:** http://13.127.17.115 · **Evaluation:** [EVALUATION.md](EVALUATION.md)
+**Live demo:** http://43.204.155.10 · **Evaluation:** [EVALUATION.md](EVALUATION.md)
 
 JanSetu helps people in India get help from the government **in whatever language they think in**:
 
