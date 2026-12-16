@@ -2,7 +2,7 @@
 
 **BharatGen Embeddathon 2026 · Team Vertex Victors (Team ID `TM-5481CAF4BB6`)**
 
-**Live demo:** https://jansetu.duckdns.org · **Evaluation:** [EVALUATION.md](EVALUATION.md)
+**Live demo:** https://jansetu.duckdns.org · **Demo video (2 min):** [watch](https://drive.google.com/file/d/12qVS7FpDx4CPfElScrAU2NF7z73Jkisf/view?usp=sharing) · **Presentation:** [slides](https://drive.google.com/file/d/1l6-IVGUBHrGMlO1tUOmlsyLyvR-HYKX_/view?usp=sharing) · **Evaluation:** [EVALUATION.md](EVALUATION.md)
 
 JanSetu helps people in India get help from the government **in whatever language they think in**:
 
