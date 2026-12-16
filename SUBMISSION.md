@@ -12,7 +12,7 @@ Submission closes **6 pm IST, 17 December**. The team leader (Lokesh Magare) sub
 | GitHub link | https://github.com/lokeshm2845/JanSetu | ✅ (make sure it is **Public**) |
 | README | `README.md` in the repo (lists every model call) | ✅ |
 | Evaluation | https://github.com/lokeshm2845/JanSetu/blob/main/EVALUATION.md | ✅ |
-| Demo link (optional) | http://43.204.155.10 (Elastic IP, fixed) | ✅ |
+| Demo link (optional) | https://jansetu.duckdns.org (Elastic IP 43.204.155.10 behind it) | ✅ |
 | API key used | Paste it **only into the form field**. Never commit it to GitHub | ⬜ |
 
 ## Steps once the API key arrives
