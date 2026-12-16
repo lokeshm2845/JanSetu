@@ -1,4 +1,5 @@
 import { useContext, useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import { ArrowRight, ExternalLink, FileText, Languages, Loader2, Phone, Search, Sparkles, X } from "lucide-react";
 import { api, Scheme, SearchResult, Stats } from "../api";
 import { LANG_LABEL, TAG_LABEL, UiCtx, useT } from "../i18n";
@@ -210,7 +211,8 @@ function SchemeDrawer({ id, onClose, onOpen }: { id: string; onClose: () => void
     return () => window.removeEventListener("keydown", esc);
   }, [id]); // eslint-disable-line
   const s = d?.scheme;
-  return (
+  // portal to <body>: an animated (transformed) page wrapper would otherwise make "fixed" page-relative
+  return createPortal(
     <div className="fixed inset-0 z-50 flex justify-end bg-ink/40 backdrop-blur-sm" onClick={onClose}>
       <aside onClick={(e) => e.stopPropagation()}
         className="scrollbar-thin h-full w-full max-w-xl animate-slideIn overflow-y-auto bg-cream shadow-2xl">
@@ -261,7 +263,8 @@ function SchemeDrawer({ id, onClose, onOpen }: { id: string; onClose: () => void
           </div>
         )}
       </aside>
-    </div>
+    </div>,
+    document.body,
   );
 }
 
