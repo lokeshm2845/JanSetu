@@ -1,6 +1,6 @@
 # JanSetu evaluation results
 
-Model: `param2:param2-embedding` · computed 2026-12-16T15:48:05.722464+00:00 · 2.63 s
+Model: `param2:param2-embedding` · computed 2026-12-16T16:17:14.960635+00:00 · 2.11 s
 
 ## 1. Scheme search (55 questions, 55 cross-lingual)
 
