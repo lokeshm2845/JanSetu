@@ -2,6 +2,8 @@
 
 **BharatGen Embeddathon 2026 · Team Vertex Victors (Team ID `TM-5481CAF4BB6`)**
 
+**Live demo:** http://13.127.17.115 · **Evaluation:** [EVALUATION.md](EVALUATION.md)
+
 JanSetu helps people in India get help from the government **in whatever language they think in**:
 
 1. **Find schemes** — a citizen describes their situation in their own words (Hindi, Tamil, Bengali, Hinglish, …) and gets the central government schemes that fit, even when the scheme text is written in another language. Every result shows *which passage matched and in which language*, plus benefits, eligibility, documents, how to apply and the official link.

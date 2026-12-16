@@ -49,8 +49,9 @@ export default function SchemeFinder({ ready }: { ready: boolean }) {
 
   // real-time: search automatically once the user pauses typing
   useEffect(() => {
-    if (q.trim().length < 8 || !ready) return;
-    const h = setTimeout(() => run(), 800);
+    // wait until the user has clearly stopped typing: each new question costs one Param 2 call
+    if (q.trim().length < 10 || !ready) return;
+    const h = setTimeout(() => run(), 1400);
     return () => clearTimeout(h);
   }, [q, ready]); // eslint-disable-line
 
@@ -106,6 +107,12 @@ export default function SchemeFinder({ ready }: { ready: boolean }) {
           ))}
         </div>
 
+        {loading && (
+          <div className="mt-6 flex items-center gap-3 rounded-xl bg-indigox-50 px-4 py-3 text-sm text-indigox-700 ring-1 ring-indigox-100">
+            <Loader2 size={16} className="animate-spin" />
+            Understanding your question with Param 2 Embedding and comparing it with 126 passages in 11 languages…
+          </div>
+        )}
         {err && <div className="mt-6 rounded-xl bg-rose-50 p-4 text-sm text-rose-700 ring-1 ring-rose-200">{err}</div>}
 
         {loading && !res && (

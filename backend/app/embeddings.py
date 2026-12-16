@@ -80,6 +80,21 @@ def _find_vectors(obj) -> list[list[float]] | None:
     return None
 
 
+# One shared HTTPS client: keeps the TLS connection to the Param 2 API open between calls,
+# so each search does not pay for a new TCP + TLS handshake.
+_client: httpx.Client | None = None
+
+
+def _http() -> httpx.Client:
+    global _client
+    if _client is None:
+        _client = httpx.Client(
+            timeout=settings.param_timeout_s,
+            limits=httpx.Limits(max_keepalive_connections=8, max_connections=16, keepalive_expiry=120),
+        )
+    return _client
+
+
 def _call_param2(texts: list[str], purpose: str) -> np.ndarray:
     headers = {"Content-Type": "application/json"}
     prefix = settings.param_auth_prefix.strip()
@@ -94,8 +109,7 @@ def _call_param2(texts: list[str], purpose: str) -> np.ndarray:
     vecs = None
     for attempt in range(4):
         try:
-            r = httpx.post(settings.param_api_url, json=payload, headers=headers,
-                           timeout=settings.param_timeout_s)
+            r = _http().post(settings.param_api_url, json=payload, headers=headers)
             if r.status_code == 429 or r.status_code >= 500:
                 raise EmbeddingError(f"HTTP {r.status_code}: {r.text[:200]}")
             if r.status_code >= 400:

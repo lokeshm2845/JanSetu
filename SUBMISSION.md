@@ -9,10 +9,10 @@ Submission closes **6 pm IST, 17 December**. The team leader (Lokesh Magare) sub
 | Competition ID | `BGA-CC5DBDB89EDA` | ✅ |
 | Team members | Lokesh Magare (leader), Parth Ramesh Bhoi | ✅ |
 | Product name | JanSetu · जनसेतु — multilingual scheme finder and complaint desk | ✅ |
-| GitHub link | `https://github.com/<user>/<repo>` | ⬜ push the repo (public) |
+| GitHub link | https://github.com/lokeshm2845/JanSetu | ✅ (make sure it is **Public**) |
 | README | `README.md` in the repo (lists every model call) | ✅ |
-| Evaluation | `EVALUATION.md` + `backend/snapshots/EVALUATION_RESULTS.md` (generated with the real key) | ⬜ run step 3 below |
-| Demo link (optional) | `http://<elastic-ip>` or `https://<name>.duckdns.org` | ⬜ deploy, see `DEPLOY_AWS.md` |
+| Evaluation | https://github.com/lokeshm2845/JanSetu/blob/main/EVALUATION.md | ✅ |
+| Demo link (optional) | http://13.127.17.115 (use the Elastic IP instead if you attached one) | ✅ |
 | API key used | Paste it **only into the form field**. Never commit it to GitHub | ⬜ |
 
 ## Steps once the API key arrives
