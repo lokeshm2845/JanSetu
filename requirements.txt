@@ -1,0 +1,3 @@
+# Python dependencies of the backend (used by src/backend/Dockerfile).
+# Front-end dependencies: src/frontend/package.json
+-r src/backend/requirements.txt

@@ -16,19 +16,19 @@ services:
     # Postgres is only reachable inside the Docker network (not published to the internet).
 
   backend:
-    build: ./backend
+    build: ./src/backend
     restart: unless-stopped
     env_file: .env
     environment:
       DATABASE_URL: postgresql://jansetu:${POSTGRES_PASSWORD:-jansetu}@db:5432/jansetu
     volumes:
-      - ./backend/snapshots:/app/snapshots
+      - ./src/backend/snapshots:/app/snapshots
     depends_on:
       db:
         condition: service_healthy
 
   frontend:
-    build: ./frontend
+    build: ./src/frontend
     restart: unless-stopped
     ports:
       - "${APP_PORT:-80}:80"

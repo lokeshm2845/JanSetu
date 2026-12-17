@@ -1,0 +1,222 @@
+[
+ {
+  "dept": "water",
+  "lang": "en",
+  "text": "Hadapsar has had no tap water for almost a week, we are buying water cans.",
+  "duplicate_of": "s1"
+ },
+ {
+  "dept": "water",
+  "lang": "gu",
+  "text": "અમારી સોસાયટીમાં પીવાનું પાણી પીળું અને ગંદું આવે છે."
+ },
+ {
+  "dept": "water",
+  "lang": "hi",
+  "text": "तांबरम में पीने के पानी में सीवर का पानी मिल रहा है, कई लोगों को दस्त हो गए।",
+  "duplicate_of": "s21"
+ },
+ {
+  "dept": "water",
+  "lang": "kn",
+  "text": "ನಮ್ಮ ಹಳ್ಳಿಯ ಬೋರ್‌ವೆಲ್ ಕೆಟ್ಟುಹೋಗಿದೆ, ಕುಡಿಯುವ ನೀರಿಲ್ಲ."
+ },
+ {
+  "dept": "electricity",
+  "lang": "hi",
+  "text": "कुकटपल्ली का ट्रांसफॉर्मर चिंगारियाँ फेंक रहा है, कभी भी फट सकता है।",
+  "duplicate_of": "s3"
+ },
+ {
+  "dept": "electricity",
+  "lang": "ta",
+  "text": "மின் கட்டணம் வழக்கத்தை விட நான்கு மடங்கு அதிகமாக வந்துள்ளது."
+ },
+ {
+  "dept": "electricity",
+  "lang": "en",
+  "text": "Alambagh faces 8 to 10 hours of power cuts daily, children can't study.",
+  "duplicate_of": "s22"
+ },
+ {
+  "dept": "electricity",
+  "lang": "bn",
+  "text": "রাস্তার আলো জ্বলছে না, রাতে অন্ধকারে চলাফেরা বিপজ্জনক।"
+ },
+ {
+  "dept": "roads",
+  "lang": "hi",
+  "text": "आउटर रिंग रोड पर बड़े-बड़े गड्ढे हैं, रोज़ बाइक वाले गिर रहे हैं।",
+  "duplicate_of": "s5"
+ },
+ {
+  "dept": "roads",
+  "lang": "te",
+  "text": "మా గ్రామానికి వెళ్లే రోడ్డు పూర్తిగా గుంతలమయమైంది."
+ },
+ {
+  "dept": "roads",
+  "lang": "gu",
+  "text": "પુલની રેલિંગ તૂટી ગઈ છે, વાહનો નીચે પડવાનો ભય છે."
+ },
+ {
+  "dept": "roads",
+  "lang": "en",
+  "text": "The road in Kalamassery is completely washed away after the rains.",
+  "duplicate_of": "s24"
+ },
+ {
+  "dept": "sanitation",
+  "lang": "hi",
+  "text": "बेहाला में दस दिनों से कूड़ा नहीं उठाया गया, बदबू से रहना मुश्किल है।",
+  "duplicate_of": "s7"
+ },
+ {
+  "dept": "sanitation",
+  "lang": "en",
+  "text": "Sewage overflowing on the streets of Velachery.",
+  "duplicate_of": "s8"
+ },
+ {
+  "dept": "sanitation",
+  "lang": "mr",
+  "text": "आमच्या गल्लीतील गटार तुंबले आहे आणि डास वाढले आहेत."
+ },
+ {
+  "dept": "sanitation",
+  "lang": "pa",
+  "text": "ਮੁਹੱਲੇ ਵਿੱਚ ਕੂੜੇ ਦੇ ਢੇਰ ਲੱਗੇ ਹਨ, ਸਫ਼ਾਈ ਕਰਮਚਾਰੀ ਨਹੀਂ ਆਉਂਦੇ।"
+ },
+ {
+  "dept": "health",
+  "lang": "en",
+  "text": "No doctor at Malihabad community health centre for three days, medicines also finished.",
+  "duplicate_of": "s9"
+ },
+ {
+  "dept": "health",
+  "lang": "mr",
+  "text": "प्राथमिक आरोग्य केंद्रात रात्री कोणीही नर्स नसते."
+ },
+ {
+  "dept": "health",
+  "lang": "ta",
+  "text": "அரசு மருத்துவமனையில் எக்ஸ்ரே இயந்திரம் பழுதாகி ஒரு மாதமாகிறது."
+ },
+ {
+  "dept": "health",
+  "lang": "gu",
+  "text": "સરકારી દવાખાનામાં દવાઓ નથી, બહારથી ખરીદવી પડે છે."
+ },
+ {
+  "dept": "police",
+  "lang": "en",
+  "text": "Chain snatching has increased a lot near Laxmi Nagar metro station at night.",
+  "duplicate_of": "s11"
+ },
+ {
+  "dept": "police",
+  "lang": "bn",
+  "text": "পাড়ায় রাতে মদ্যপদের উৎপাত বেড়েছে, মেয়েরা বাইরে বেরোতে ভয় পায়।"
+ },
+ {
+  "dept": "police",
+  "lang": "kn",
+  "text": "ನನ್ನ ಮೊಬೈಲ್ ಕಳುವಾಗಿದೆ ಆದರೆ ಠಾಣೆಯಲ್ಲಿ ದೂರು ದಾಖಲಿಸುತ್ತಿಲ್ಲ."
+ },
+ {
+  "dept": "police",
+  "lang": "hi",
+  "text": "मेरी मोटरसाइकिल चोरी हो गई पर थाने में रिपोर्ट नहीं लिखी जा रही।",
+  "duplicate_of": "s28"
+ },
+ {
+  "dept": "food_supply",
+  "lang": "en",
+  "text": "The ration dealer gives two kilos less grain every month and threatens us when we complain.",
+  "duplicate_of": "s13"
+ },
+ {
+  "dept": "food_supply",
+  "lang": "ta",
+  "text": "ரேஷன் கடையில் அரிசி தரமற்றதாக உள்ளது, புழுக்கள் உள்ளன."
+ },
+ {
+  "dept": "food_supply",
+  "lang": "mr",
+  "text": "रेशन दुकानदार अंगठा लावल्यानंतरही धान्य देत नाही."
+ },
+ {
+  "dept": "food_supply",
+  "lang": "hi",
+  "text": "नए राशन कार्ड का आवेदन एक साल से मंज़ूर नहीं हुआ।",
+  "duplicate_of": "s27"
+ },
+ {
+  "dept": "education",
+  "lang": "en",
+  "text": "Sanganer government school has no maths or science teacher.",
+  "duplicate_of": "s15"
+ },
+ {
+  "dept": "education",
+  "lang": "te",
+  "text": "పాఠశాలలో మరుగుదొడ్లు లేక విద్యార్థినులు ఇబ్బంది పడుతున్నారు."
+ },
+ {
+  "dept": "education",
+  "lang": "hi",
+  "text": "सरकारी स्कूल के मिड-डे मील में कीड़े मिले।",
+  "duplicate_of": "s16"
+ },
+ {
+  "dept": "education",
+  "lang": "bn",
+  "text": "স্কুলের ছাত্রছাত্রীরা এখনও পাঠ্যবই পায়নি।"
+ },
+ {
+  "dept": "transport",
+  "lang": "hi",
+  "text": "हमारे गाँव से शहर जाने वाली सरकारी बस एक महीने से बंद है, छात्र कॉलेज नहीं जा पा रहे।",
+  "duplicate_of": "s17"
+ },
+ {
+  "dept": "transport",
+  "lang": "mr",
+  "text": "एसटी बसचा चालक मोबाईलवर बोलत बेदरकारपणे गाडी चालवतो."
+ },
+ {
+  "dept": "transport",
+  "lang": "en",
+  "text": "Government buses never come on time, we wait for hours.",
+  "duplicate_of": "s18"
+ },
+ {
+  "dept": "transport",
+  "lang": "ml",
+  "text": "ബസ് സ്റ്റാൻഡിൽ കുടിവെള്ളവും ഇരിപ്പിടവും ഇല്ല."
+ },
+ {
+  "dept": "welfare",
+  "lang": "hi",
+  "text": "मेरी माँ की वृद्धावस्था पेंशन चार महीने से खाते में नहीं आई।",
+  "duplicate_of": "s19"
+ },
+ {
+  "dept": "welfare",
+  "lang": "ta",
+  "text": "மாற்றுத்திறனாளி உதவித்தொகை ஆறு மாதங்களாக வரவில்லை.",
+  "duplicate_of": "s26"
+ },
+ {
+  "dept": "welfare",
+  "lang": "gu",
+  "text": "વિધવા સહાયની અરજી આઠ મહિનાથી પેન્ડિંગ છે.",
+  "duplicate_of": "s20"
+ },
+ {
+  "dept": "welfare",
+  "lang": "en",
+  "text": "Post-matric scholarship money has not reached my bank account this year."
+ }
+]

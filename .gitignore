@@ -4,7 +4,7 @@
 
 # build / deps
 node_modules/
-frontend/dist/
+src/frontend/dist/
 __pycache__/
 *.pyc
 .venv/
@@ -18,12 +18,12 @@ __pycache__/
 
 DEPLOY_AWS.md
 SUBMISSION.md
-docs/DEMO_SCRIPT.md
+extra/DEMO_SCRIPT.md
 
-docs/JanSetu_Demo.mp4
+extra/JanSetu_Demo.mp4
 
-docs/JanSetu_Demo.srt
+extra/JanSetu_Demo.srt
 
-docs/JanSetu_Demo.pptx
+extra/JanSetu_Demo.pptx
 
-docs/screenshots/
+extra/screenshots/

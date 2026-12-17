@@ -1,0 +1,41 @@
+﻿#,language,complaint,expected_department,returned_department,confidence,sent_to_officer_for_review,department_correct,urgency,expected_repeat_of,returned_repeat_of,similarity,repeat_correct
+1,en,"Hadapsar has had no tap water for almost a week, we are buying water cans.",water,water,0.98,no,yes,urgent,JS-1001,JS-1001,0.889,yes
+2,gu,અમારી સોસાયટીમાં પીવાનું પાણી પીળું અને ગંદું આવે છે.,water,water,0.95,no,yes,urgent,(new),(new),,yes
+3,hi,"तांबरम में पीने के पानी में सीवर का पानी मिल रहा है, कई लोगों को दस्त हो गए।",water,water,0.77,no,yes,urgent,JS-1021,JS-1021,0.936,yes
+4,kn,"ನಮ್ಮ ಹಳ್ಳಿಯ ಬೋರ್‌ವೆಲ್ ಕೆಟ್ಟುಹೋಗಿದೆ, ಕುಡಿಯುವ ನೀರಿಲ್ಲ.",water,water,0.98,no,yes,urgent,(new),(new),,yes
+5,hi,"कुकटपल्ली का ट्रांसफॉर्मर चिंगारियाँ फेंक रहा है, कभी भी फट सकता है।",electricity,electricity,0.78,no,yes,urgent,JS-1003,JS-1003,0.899,yes
+6,ta,மின் கட்டணம் வழக்கத்தை விட நான்கு மடங்கு அதிகமாக வந்துள்ளது.,electricity,electricity,0.90,no,yes,urgent,(new),(new),,yes
+7,en,"Alambagh faces 8 to 10 hours of power cuts daily, children can't study.",electricity,electricity,0.76,no,yes,urgent,JS-1022,JS-1022,0.948,yes
+8,bn,"রাস্তার আলো জ্বলছে না, রাতে অন্ধকারে চলাফেরা বিপজ্জনক।",electricity,roads,0.45,yes,no,urgent,(new),(new),,yes
+9,hi,"आउटर रिंग रोड पर बड़े-बड़े गड्ढे हैं, रोज़ बाइक वाले गिर रहे हैं।",roads,roads,0.95,no,yes,urgent,JS-1005,JS-1005,0.964,yes
+10,te,మా గ్రామానికి వెళ్లే రోడ్డు పూర్తిగా గుంతలమయమైంది.,roads,roads,0.59,no,yes,urgent,(new),(new),,yes
+11,gu,"પુલની રેલિંગ તૂટી ગઈ છે, વાહનો નીચે પડવાનો ભય છે.",roads,roads,0.96,no,yes,urgent,(new),(new),,yes
+12,en,The road in Kalamassery is completely washed away after the rains.,roads,roads,0.84,no,yes,urgent,JS-1024,JS-1024,0.900,yes
+13,hi,"बेहाला में दस दिनों से कूड़ा नहीं उठाया गया, बदबू से रहना मुश्किल है।",sanitation,sanitation,0.86,no,yes,urgent,JS-1007,JS-1007,0.955,yes
+14,en,Sewage overflowing on the streets of Velachery.,sanitation,sanitation,0.86,no,yes,urgent,JS-1008,JS-1008,0.916,yes
+15,mr,आमच्या गल्लीतील गटार तुंबले आहे आणि डास वाढले आहेत.,sanitation,sanitation,0.78,no,yes,urgent,(new),(new),,yes
+16,pa,"ਮੁਹੱਲੇ ਵਿੱਚ ਕੂੜੇ ਦੇ ਢੇਰ ਲੱਗੇ ਹਨ, ਸਫ਼ਾਈ ਕਰਮਚਾਰੀ ਨਹੀਂ ਆਉਂਦੇ।",sanitation,sanitation,0.92,no,yes,urgent,(new),(new),,yes
+17,en,"No doctor at Malihabad community health centre for three days, medicines also finished.",health,health,0.96,no,yes,urgent,JS-1009,JS-1009,0.913,yes
+18,mr,प्राथमिक आरोग्य केंद्रात रात्री कोणीही नर्स नसते.,health,health,1.00,no,yes,urgent,(new),(new),,yes
+19,ta,அரசு மருத்துவமனையில் எக்ஸ்ரே இயந்திரம் பழுதாகி ஒரு மாதமாகிறது.,health,health,0.90,no,yes,urgent,(new),(new),,yes
+20,gu,"સરકારી દવાખાનામાં દવાઓ નથી, બહારથી ખરીદવી પડે છે.",health,health,0.99,no,yes,urgent,(new),JS-1025,0.937,no (false link)
+21,en,Chain snatching has increased a lot near Laxmi Nagar metro station at night.,police,police,0.98,no,yes,urgent,JS-1011,JS-1011,0.952,yes
+22,bn,"পাড়ায় রাতে মদ্যপদের উৎপাত বেড়েছে, মেয়েরা বাইরে বেরোতে ভয় পায়।",police,police,0.97,no,yes,urgent,(new),(new),,yes
+23,kn,ನನ್ನ ಮೊಬೈಲ್ ಕಳುವಾಗಿದೆ ಆದರೆ ಠಾಣೆಯಲ್ಲಿ ದೂರು ದಾಖಲಿಸುತ್ತಿಲ್ಲ.,police,police,0.77,no,yes,urgent,(new),(new),,yes
+24,hi,मेरी मोटरसाइकिल चोरी हो गई पर थाने में रिपोर्ट नहीं लिखी जा रही।,police,police,0.98,no,yes,urgent,JS-1028,JS-1028,0.979,yes
+25,en,The ration dealer gives two kilos less grain every month and threatens us when we complain.,food_supply,food_supply,0.99,no,yes,urgent,JS-1013,JS-1013,0.922,yes
+26,ta,"ரேஷன் கடையில் அரிசி தரமற்றதாக உள்ளது, புழுக்கள் உள்ளன.",food_supply,food_supply,0.99,no,yes,urgent,(new),(new),,yes
+27,mr,रेशन दुकानदार अंगठा लावल्यानंतरही धान्य देत नाही.,food_supply,food_supply,0.99,no,yes,urgent,(new),(new),,yes
+28,hi,नए राशन कार्ड का आवेदन एक साल से मंज़ूर नहीं हुआ।,food_supply,food_supply,0.54,yes,yes,normal,JS-1027,JS-1027,0.956,yes
+29,en,Sanganer government school has no maths or science teacher.,education,education,0.98,no,yes,urgent,JS-1015,JS-1015,0.890,yes
+30,te,పాఠశాలలో మరుగుదొడ్లు లేక విద్యార్థినులు ఇబ్బంది పడుతున్నారు.,education,education,0.97,no,yes,urgent,(new),(new),,yes
+31,hi,सरकारी स्कूल के मिड-डे मील में कीड़े मिले।,education,education,0.96,no,yes,urgent,JS-1016,JS-1016,0.927,yes
+32,bn,স্কুলের ছাত্রছাত্রীরা এখনও পাঠ্যবই পায়নি।,education,education,0.99,no,yes,normal,(new),JS-1029,0.888,no (false link)
+33,hi,"हमारे गाँव से शहर जाने वाली सरकारी बस एक महीने से बंद है, छात्र कॉलेज नहीं जा पा रहे।",transport,transport,0.92,no,yes,urgent,JS-1017,JS-1017,0.974,yes
+34,mr,एसटी बसचा चालक मोबाईलवर बोलत बेदरकारपणे गाडी चालवतो.,transport,transport,0.99,no,yes,urgent,(new),(new),,yes
+35,en,"Government buses never come on time, we wait for hours.",transport,transport,0.99,no,yes,urgent,JS-1018,JS-1018,0.915,yes
+36,ml,ബസ് സ്റ്റാൻഡിൽ കുടിവെള്ളവും ഇരിപ്പിടവും ഇല്ല.,transport,transport,0.69,no,yes,normal,(new),(new),,yes
+37,hi,मेरी माँ की वृद्धावस्था पेंशन चार महीने से खाते में नहीं आई।,welfare,welfare,0.98,no,yes,normal,JS-1019,JS-1019,0.944,yes
+38,ta,மாற்றுத்திறனாளி உதவித்தொகை ஆறு மாதங்களாக வரவில்லை.,welfare,welfare,0.98,no,yes,normal,JS-1026,JS-1026,0.858,yes
+39,gu,વિધવા સહાયની અરજી આઠ મહિનાથી પેન્ડિંગ છે.,welfare,welfare,0.95,no,yes,normal,JS-1020,(new),,no (missed)
+40,en,Post-matric scholarship money has not reached my bank account this year.,welfare,welfare,0.98,no,yes,normal,(new),(new),,yes

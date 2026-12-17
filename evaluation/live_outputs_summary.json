@@ -1,0 +1,18 @@
+{
+ "scheme_questions": 55,
+ "hit1": 0.9090909090909091,
+ "hit3": 1.0,
+ "complaints": 40,
+ "routing_acc": 0.975,
+ "auto_routed": 38,
+ "auto_acc": 1.0,
+ "sent_for_review": 2,
+ "repeat_precision": 0.9047619047619048,
+ "repeat_recall": 0.95,
+ "repeat_f1": 0.9268292682926829,
+ "tp": 19,
+ "fp": 2,
+ "fn": 1,
+ "tn": 18,
+ "api_calls_used": 0
+}

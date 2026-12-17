@@ -26,7 +26,7 @@ export default function Evaluation() {
           <h1 className="text-2xl font-extrabold tracking-tight sm:text-3xl">{t("e_title")}</h1>
           <p className="mt-1 max-w-3xl text-ink-soft">
             Held-out test sets written by the team: {s?.queries ?? "…"} citizen questions in 11 languages + Hinglish,
-            and {g?.routing.n ?? "…"} complaints in 12 languages. Nothing here was used to tune the examples.
+            and {g?.routing.n ?? "…"} complaints in 10 languages. Nothing here was used to tune the examples.
             {e?.model && <> Model: <code className="rounded bg-white px-1.5 py-0.5 text-xs ring-1 ring-ink/10">{e.model}</code></>}
           </p>
         </div>

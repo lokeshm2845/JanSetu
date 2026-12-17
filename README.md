@@ -2,7 +2,7 @@
 
 **BharatGen Embeddathon 2026 · Team Vertex Victors (Team ID `TM-5481CAF4BB6`)**
 
-**Live demo:** https://jansetu.duckdns.org · **Demo video (2 min):** [watch](https://drive.google.com/file/d/12qVS7FpDx4CPfElScrAU2NF7z73Jkisf/view?usp=sharing) · **Presentation:** [slides](https://drive.google.com/file/d/1l6-IVGUBHrGMlO1tUOmlsyLyvR-HYKX_/view?usp=sharing) · **Evaluation:** [EVALUATION.md](EVALUATION.md)
+**Live demo:** https://jansetu.duckdns.org · **Demo video (2 min):** [watch](https://drive.google.com/file/d/12qVS7FpDx4CPfElScrAU2NF7z73Jkisf/view?usp=sharing) · **Presentation:** [slides](https://drive.google.com/file/d/1l6-IVGUBHrGMlO1tUOmlsyLyvR-HYKX_/view?usp=sharing) · **Evaluation:** [evaluation/](evaluation/)
 
 JanSetu helps people in India get help from the government **in whatever language they think in**:
 
@@ -22,7 +22,7 @@ JanSetu helps people in India get help from the government **in whatever languag
 
 ## Model calls (complete list, as required by the rules)
 
-Every model call goes through **one function**: [`backend/app/embeddings.py`](backend/app/embeddings.py) → `embed()` → `_call_param2()` → `POST {PARAM_API_URL}` (Param 2 Embedding). Each network call is logged in the `model_calls` table and shown live on the *How it works* page and at `GET /api/model-calls`.
+Every model call goes through **one function**: [`src/backend/app/embeddings.py`](src/backend/app/embeddings.py) → `embed()` → `_call_param2()` → `POST {PARAM_API_URL}` (Param 2 Embedding). Each network call is logged in the `model_calls` table and shown live on the *How it works* page and at `GET /api/model-calls`.
 
 | # | When | Where in code | What is sent to Param 2 Embedding | Role | Log tag |
 |---|------|---------------|-----------------------------------|------|---------|
@@ -58,8 +58,8 @@ nginx  (frontend container, port 80) ──proxy──►  FastAPI (backend cont
                                              PostgreSQL 16 + pgvector (db container, private network)
 ```
 
-* **Frontend ↔ backend:** the React app only ever calls relative URLs (`/api/...`). In Docker, nginx forwards `/api` and the `/api/ws` WebSocket to the `backend` service ([`frontend/nginx.conf`](frontend/nginx.conf)). In local dev, Vite's proxy does the same ([`frontend/vite.config.ts`](frontend/vite.config.ts)). No CORS, no hard-coded hosts.
-* **Backend ↔ database:** `DATABASE_URL=postgresql://jansetu:…@db:5432/jansetu`, set in `docker-compose.yml`. The schema is created automatically on start-up ([`backend/app/db.py`](backend/app/db.py)). The database port is not exposed to the internet.
+* **Frontend ↔ backend:** the React app only ever calls relative URLs (`/api/...`). In Docker, nginx forwards `/api` and the `/api/ws` WebSocket to the `backend` service ([`src/frontend/nginx.conf`](src/frontend/nginx.conf)). In local dev, Vite's proxy does the same ([`src/frontend/vite.config.ts`](src/frontend/vite.config.ts)). No CORS, no hard-coded hosts.
+* **Backend ↔ database:** `DATABASE_URL=postgresql://jansetu:…@db:5432/jansetu`, set in `docker-compose.yml`. The schema is created automatically on start-up ([`src/backend/app/db.py`](src/backend/app/db.py)). The database port is not exposed to the internet.
 
 ### Database tables
 `schemes`, `scheme_passages` (3 passages per scheme: English overview, English details, regional-language text, each with a `vector`), `departments`, `dept_examples`, `urgency_examples`, `grievances`, `embedding_cache`, `model_calls`, `app_state` (evaluation results and calibrated thresholds).
@@ -96,17 +96,17 @@ After you have used the app with the real key, save all Param 2 vectors:
 ```powershell
 docker compose exec backend python -m app.snapshot export
 ```
-This writes `backend/snapshots/embedding_cache.jsonl.gz` (commit it). On any new deployment the backend imports it on start-up, so the scheme index, evaluation, sample searches and sample complaints keep working without further API calls.
+This writes `src/backend/snapshots/embedding_cache.jsonl.gz` (commit it). On any new deployment the backend imports it on start-up, so the scheme index, evaluation, sample searches and sample complaints keep working without further API calls.
 
 ### Run without Docker (development)
 ```powershell
 # terminal 1: database only
 docker compose up -d db
 # terminal 2: backend
-cd backend; python -m venv .venv; .venv\Scripts\Activate.ps1; pip install -r requirements.txt
+cd src/backend; python -m venv .venv; .venv\Scripts\Activate.ps1; pip install -r requirements.txt
 $env:DATABASE_URL="postgresql://jansetu:jansetu@localhost:5432/jansetu"; uvicorn app.main:app --reload
 # terminal 3: frontend
-cd frontend; npm install; npm run dev     # http://localhost:5173
+cd src/frontend; npm install; npm run dev     # http://localhost:5173
 ```
 (For this mode add `ports: ["5432:5432"]` under `db` in `docker-compose.yml`.)
 
@@ -124,10 +124,30 @@ cd frontend; npm install; npm run dev     # http://localhost:5173
 | WS | `/api/ws` | live complaint events |
 
 ## Evaluation (short)
-See **[EVALUATION.md](EVALUATION.md)** and the in-app *Evaluation* page. Summary of the method:
+See **[evaluation/](evaluation/)** and the in-app *Evaluation* page. Summary of the method:
 * **Scheme search:** 55 held-out citizen questions in 11 languages + Hinglish, each with the correct scheme(s). Metrics: hit@1, hit@3, hit@5, MRR. Compared against a TF-IDF keyword search. A **strict cross-lingual** run removes all English text from the index, so a question must match a scheme described only in another Indian language.
-* **Complaint routing:** 40 held-out complaints in 12 languages, 4 per department; accuracy overall, per language and per department.
+* **Complaint routing:** 40 held-out complaints in 10 languages, 4 per department; accuracy overall, per language and per department.
 * **Repeat detection:** 20 of those complaints are paraphrases (mostly in another language) of the 28 earlier seed complaints; 20 are new. Precision / recall / F1. The threshold is calibrated on this set and stored per model.
+
+**Results with Param 2 Embedding:** right scheme first 90.9% (keyword search 23.6%), in the top 3 100% (keyword 25.5%), MRR 0.955 (keyword 0.245); regional-language text only: 89.1% first, 100% top 3. Routing 97.5% (100% on the complaints it routes itself; 2 low-confidence ones go to an officer). Repeats: precision 90%, recall 90%, F1 90%.
+
+## Languages tested
+| Language | Scheme questions | Complaints | Right scheme in top 3 |
+|---|---|---|---|
+| Hindi | 7 | 9 | 100% |
+| English | 7 | 10 | 100% |
+| Hinglish (Hindi in Roman script) | 6 | – | 100% |
+| Bengali | 5 | 3 | 100% |
+| Marathi | 5 | 4 | 100% |
+| Tamil | 5 | 4 | 100% |
+| Telugu | 4 | 2 | 100% |
+| Gujarati | 4 | 4 | 100% |
+| Kannada | 4 | 2 | 100% |
+| Malayalam | 3 | 1 | 100% |
+| Punjabi | 3 | 1 | 100% |
+| Odia | 2 | – | 100% |
+
+Scheme texts are searchable in English plus 10 Indian languages (Hindi, Marathi, Tamil, Bengali, Telugu, Gujarati, Kannada, Malayalam, Punjabi, Odia). The app interface is in English, Hindi and Marathi.
 
 ## Data and credits
 * Scheme facts were summarised by the team from the official portals linked in each record (pmkisan.gov.in, pmjay.gov.in, myscheme.gov.in, nsap.nic.in, etc.) in December 2026. **Amounts and rules change: always confirm on the official portal.**
@@ -135,9 +155,15 @@ See **[EVALUATION.md](EVALUATION.md)** and the in-app *Evaluation* page. Summary
 * Open-source software: FastAPI, Uvicorn, psycopg, pgvector, NumPy, httpx, PostgreSQL, React, Vite, Tailwind CSS, lucide-react, nginx, Google Noto fonts.
 
 ## Repository layout
+Follows the layout recommended by BharatGen.
 ```
-backend/   FastAPI app (app/), datasets (data/), vector snapshot (snapshots/)
-frontend/  React app (src/), nginx.conf, Dockerfile
-docs/      presentation
-docker-compose.yml   .env.example   EVALUATION.md
+README.md          what it does, how to run it, every model call, results, languages, credits
+.env.example       variable names (the API key is left empty)
+.gitignore         lists .env
+requirements.txt   Python dependencies (points to src/backend/requirements.txt); front-end deps in src/frontend/package.json
+docker-compose.yml runs db + backend + frontend
+src/backend/       FastAPI app (app/), datasets (data/), vector snapshot (snapshots/), Dockerfile
+src/frontend/      React app (src/), nginx.conf, Dockerfile
+evaluation/        test queries, the product's output for every query, and results
+extra/             presentation (PPTX + PDF) and links to the demo video
 ```
